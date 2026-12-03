@@ -1,0 +1,17 @@
+# Compile of BCD_Decode.vhd was successful.
+# Compile of clock_divider.vhd was successful.
+# Compile of Digit.vhd was successful.
+# Compile of HA.vhd was successful.
+# Compile of Mux2to1.vhd was successful.
+# Compile of RCA.vhd was successful.
+# Compile of RegN.vhd was successful.
+# Compile of Stopwatch.vhd was successful.
+# Compile of StopwatchTestbench.vhd failed with 1 errors.
+# Compile of MUXTestbench.vhd was successful.
+# Compile of RcaTestbench.vhd failed with 1 errors.
+# Compile of DigitTestbench.vhd failed with 1 errors.
+# Compile of BcdTestbench.vhd failed with 1 errors.
+# 13 compiles, 4 failed with 4 errors.
+# Compile of MUXTestbench.vhd failed with 8 errors.
+# Compile of MUXTestbench.vhd failed with 8 errors.
+# Compile of MUXTestbench.vhd was successful.

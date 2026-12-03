@@ -17,7 +17,7 @@
 -- PROGRAM "Quartus Prime"
 -- VERSION "Version 20.1.0 Build 711 06/05/2020 SJ Lite Edition"
 
--- DATE "11/20/2026 22:54:06"
+-- DATE "12/03/2026 11:44:20"
 
 -- 
 -- Device: Altera EP4CE115F29C7 Package FBGA780
@@ -80,29 +80,29 @@ ENTITY 	Stopwatch IS
 	reset : IN std_logic;
 	start : IN std_logic;
 	clk : IN std_logic;
-	Seg0 : OUT std_logic_vector(6 DOWNTO 0);
-	seg1 : OUT std_logic_vector(6 DOWNTO 0)
+	Seg0 : BUFFER std_logic_vector(6 DOWNTO 0);
+	seg1 : BUFFER std_logic_vector(6 DOWNTO 0)
 	);
 END Stopwatch;
 
 -- Design Ports Information
--- reset	=>  Location: PIN_G10,	 I/O Standard: 2.5 V,	 Current Strength: Default
--- start	=>  Location: PIN_AG4,	 I/O Standard: 2.5 V,	 Current Strength: Default
--- clk	=>  Location: PIN_F7,	 I/O Standard: 2.5 V,	 Current Strength: Default
--- Seg0[0]	=>  Location: PIN_AD14,	 I/O Standard: 2.5 V,	 Current Strength: Default
--- Seg0[1]	=>  Location: PIN_R3,	 I/O Standard: 2.5 V,	 Current Strength: Default
--- Seg0[2]	=>  Location: PIN_D11,	 I/O Standard: 2.5 V,	 Current Strength: Default
--- Seg0[3]	=>  Location: PIN_AG21,	 I/O Standard: 2.5 V,	 Current Strength: Default
--- Seg0[4]	=>  Location: PIN_U2,	 I/O Standard: 2.5 V,	 Current Strength: Default
--- Seg0[5]	=>  Location: PIN_G14,	 I/O Standard: 2.5 V,	 Current Strength: Default
--- Seg0[6]	=>  Location: PIN_AE20,	 I/O Standard: 2.5 V,	 Current Strength: Default
--- seg1[0]	=>  Location: PIN_N3,	 I/O Standard: 2.5 V,	 Current Strength: Default
--- seg1[1]	=>  Location: PIN_C13,	 I/O Standard: 2.5 V,	 Current Strength: Default
--- seg1[2]	=>  Location: PIN_AB20,	 I/O Standard: 2.5 V,	 Current Strength: Default
--- seg1[3]	=>  Location: PIN_B7,	 I/O Standard: 2.5 V,	 Current Strength: Default
--- seg1[4]	=>  Location: PIN_G19,	 I/O Standard: 2.5 V,	 Current Strength: Default
--- seg1[5]	=>  Location: PIN_R26,	 I/O Standard: 2.5 V,	 Current Strength: Default
--- seg1[6]	=>  Location: PIN_AE11,	 I/O Standard: 2.5 V,	 Current Strength: Default
+-- reset	=>  Location: PIN_AB28,	 I/O Standard: 2.5 V,	 Current Strength: Default
+-- start	=>  Location: PIN_AC28,	 I/O Standard: 2.5 V,	 Current Strength: Default
+-- clk	=>  Location: PIN_Y2,	 I/O Standard: 2.5 V,	 Current Strength: Default
+-- Seg0[0]	=>  Location: PIN_G18,	 I/O Standard: 2.5 V,	 Current Strength: Default
+-- Seg0[1]	=>  Location: PIN_F22,	 I/O Standard: 2.5 V,	 Current Strength: Default
+-- Seg0[2]	=>  Location: PIN_E17,	 I/O Standard: 2.5 V,	 Current Strength: Default
+-- Seg0[3]	=>  Location: PIN_L26,	 I/O Standard: 2.5 V,	 Current Strength: Default
+-- Seg0[4]	=>  Location: PIN_L25,	 I/O Standard: 2.5 V,	 Current Strength: Default
+-- Seg0[5]	=>  Location: PIN_J22,	 I/O Standard: 2.5 V,	 Current Strength: Default
+-- Seg0[6]	=>  Location: PIN_H22,	 I/O Standard: 2.5 V,	 Current Strength: Default
+-- seg1[0]	=>  Location: PIN_M24,	 I/O Standard: 2.5 V,	 Current Strength: Default
+-- seg1[1]	=>  Location: PIN_Y22,	 I/O Standard: 2.5 V,	 Current Strength: Default
+-- seg1[2]	=>  Location: PIN_W21,	 I/O Standard: 2.5 V,	 Current Strength: Default
+-- seg1[3]	=>  Location: PIN_W22,	 I/O Standard: 2.5 V,	 Current Strength: Default
+-- seg1[4]	=>  Location: PIN_W25,	 I/O Standard: 2.5 V,	 Current Strength: Default
+-- seg1[5]	=>  Location: PIN_U23,	 I/O Standard: 2.5 V,	 Current Strength: Default
+-- seg1[6]	=>  Location: PIN_U24,	 I/O Standard: 2.5 V,	 Current Strength: Default
 
 
 ARCHITECTURE structure OF Stopwatch IS
@@ -161,7 +161,7 @@ PORT MAP (
 	devclrn => ww_devclrn,
 	devpor => ww_devpor);
 
--- Location: IOOBUF_X56_Y0_N16
+-- Location: IOOBUF_X69_Y73_N23
 \Seg0[0]~output\ : cycloneive_io_obuf
 -- pragma translate_off
 GENERIC MAP (
@@ -173,7 +173,7 @@ PORT MAP (
 	devoe => ww_devoe,
 	o => \Seg0[0]~output_o\);
 
--- Location: IOOBUF_X0_Y34_N23
+-- Location: IOOBUF_X107_Y73_N23
 \Seg0[1]~output\ : cycloneive_io_obuf
 -- pragma translate_off
 GENERIC MAP (
@@ -185,7 +185,7 @@ PORT MAP (
 	devoe => ww_devoe,
 	o => \Seg0[1]~output_o\);
 
--- Location: IOOBUF_X23_Y73_N9
+-- Location: IOOBUF_X67_Y73_N23
 \Seg0[2]~output\ : cycloneive_io_obuf
 -- pragma translate_off
 GENERIC MAP (
@@ -197,7 +197,7 @@ PORT MAP (
 	devoe => ww_devoe,
 	o => \Seg0[2]~output_o\);
 
--- Location: IOOBUF_X74_Y0_N9
+-- Location: IOOBUF_X115_Y50_N2
 \Seg0[3]~output\ : cycloneive_io_obuf
 -- pragma translate_off
 GENERIC MAP (
@@ -209,7 +209,7 @@ PORT MAP (
 	devoe => ww_devoe,
 	o => \Seg0[3]~output_o\);
 
--- Location: IOOBUF_X0_Y30_N2
+-- Location: IOOBUF_X115_Y54_N16
 \Seg0[4]~output\ : cycloneive_io_obuf
 -- pragma translate_off
 GENERIC MAP (
@@ -221,7 +221,7 @@ PORT MAP (
 	devoe => ww_devoe,
 	o => \Seg0[4]~output_o\);
 
--- Location: IOOBUF_X47_Y73_N16
+-- Location: IOOBUF_X115_Y67_N16
 \Seg0[5]~output\ : cycloneive_io_obuf
 -- pragma translate_off
 GENERIC MAP (
@@ -233,7 +233,7 @@ PORT MAP (
 	devoe => ww_devoe,
 	o => \Seg0[5]~output_o\);
 
--- Location: IOOBUF_X85_Y0_N23
+-- Location: IOOBUF_X115_Y69_N2
 \Seg0[6]~output\ : cycloneive_io_obuf
 -- pragma translate_off
 GENERIC MAP (
@@ -245,7 +245,7 @@ PORT MAP (
 	devoe => ww_devoe,
 	o => \Seg0[6]~output_o\);
 
--- Location: IOOBUF_X0_Y46_N23
+-- Location: IOOBUF_X115_Y41_N2
 \seg1[0]~output\ : cycloneive_io_obuf
 -- pragma translate_off
 GENERIC MAP (
@@ -257,7 +257,7 @@ PORT MAP (
 	devoe => ww_devoe,
 	o => \seg1[0]~output_o\);
 
--- Location: IOOBUF_X54_Y73_N2
+-- Location: IOOBUF_X115_Y30_N9
 \seg1[1]~output\ : cycloneive_io_obuf
 -- pragma translate_off
 GENERIC MAP (
@@ -269,7 +269,7 @@ PORT MAP (
 	devoe => ww_devoe,
 	o => \seg1[1]~output_o\);
 
--- Location: IOOBUF_X100_Y0_N2
+-- Location: IOOBUF_X115_Y25_N23
 \seg1[2]~output\ : cycloneive_io_obuf
 -- pragma translate_off
 GENERIC MAP (
@@ -281,7 +281,7 @@ PORT MAP (
 	devoe => ww_devoe,
 	o => \seg1[2]~output_o\);
 
--- Location: IOOBUF_X29_Y73_N9
+-- Location: IOOBUF_X115_Y30_N2
 \seg1[3]~output\ : cycloneive_io_obuf
 -- pragma translate_off
 GENERIC MAP (
@@ -293,7 +293,7 @@ PORT MAP (
 	devoe => ww_devoe,
 	o => \seg1[3]~output_o\);
 
--- Location: IOOBUF_X69_Y73_N16
+-- Location: IOOBUF_X115_Y20_N9
 \seg1[4]~output\ : cycloneive_io_obuf
 -- pragma translate_off
 GENERIC MAP (
@@ -305,7 +305,7 @@ PORT MAP (
 	devoe => ww_devoe,
 	o => \seg1[4]~output_o\);
 
--- Location: IOOBUF_X115_Y33_N9
+-- Location: IOOBUF_X115_Y22_N2
 \seg1[5]~output\ : cycloneive_io_obuf
 -- pragma translate_off
 GENERIC MAP (
@@ -317,7 +317,7 @@ PORT MAP (
 	devoe => ww_devoe,
 	o => \seg1[5]~output_o\);
 
--- Location: IOOBUF_X35_Y0_N23
+-- Location: IOOBUF_X115_Y28_N9
 \seg1[6]~output\ : cycloneive_io_obuf
 -- pragma translate_off
 GENERIC MAP (
@@ -329,7 +329,7 @@ PORT MAP (
 	devoe => ww_devoe,
 	o => \seg1[6]~output_o\);
 
--- Location: IOIBUF_X20_Y73_N8
+-- Location: IOIBUF_X115_Y17_N1
 \reset~input\ : cycloneive_io_ibuf
 -- pragma translate_off
 GENERIC MAP (
@@ -340,7 +340,7 @@ PORT MAP (
 	i => ww_reset,
 	o => \reset~input_o\);
 
--- Location: IOIBUF_X9_Y0_N22
+-- Location: IOIBUF_X115_Y14_N1
 \start~input\ : cycloneive_io_ibuf
 -- pragma translate_off
 GENERIC MAP (
@@ -351,7 +351,7 @@ PORT MAP (
 	i => ww_start,
 	o => \start~input_o\);
 
--- Location: IOIBUF_X9_Y73_N8
+-- Location: IOIBUF_X0_Y36_N15
 \clk~input\ : cycloneive_io_ibuf
 -- pragma translate_off
 GENERIC MAP (

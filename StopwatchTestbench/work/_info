@@ -1,0 +1,425 @@
+m255
+K4
+z2
+!s11e vcom 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/Users/Admin/Documents/ECE275/Lab6Testbench
+Ebcd_decode
+Z0 w1795235446
+Z1 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z2 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 0
+Z3 dC:/Users/Admin/Documents/ECE275/StopwatchTestbench
+Z4 8C:/Users/Admin/Documents/ECE275/Stopwatch/BCD_Decode.vhd
+Z5 FC:/Users/Admin/Documents/ECE275/Stopwatch/BCD_Decode.vhd
+l0
+L4 1
+VYB<S9bobJo5PlemaX>6VL1
+!s100 =DT<XfLHlQQ9Y_D0=k@EZ1
+Z6 OV;C;2020.1;71
+32
+Z7 !s110 1796321113
+!i10b 1
+Z8 !s108 1796321113.000000
+Z9 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Admin/Documents/ECE275/Stopwatch/BCD_Decode.vhd|
+Z10 !s107 C:/Users/Admin/Documents/ECE275/Stopwatch/BCD_Decode.vhd|
+!i113 1
+Z11 o-work work -2002 -explicit
+Z12 tExplicit 1 CvgOpt 0
+Aarch
+R1
+R2
+DEx4 work 10 bcd_decode 0 22 YB<S9bobJo5PlemaX>6VL1
+!i122 0
+l13
+L9 15
+VgAa=]5I3mELdH<_TFARNG1
+!s100 ;`nYCnI?g<m<A^iEYl4>J3
+R6
+32
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 1
+R11
+R12
+Eclock_divider
+Z13 w1795127425
+R1
+R2
+!i122 1
+R3
+Z14 8C:/Users/Admin/Documents/ECE275/Stopwatch/clock_divider.vhd
+Z15 FC:/Users/Admin/Documents/ECE275/Stopwatch/clock_divider.vhd
+l0
+L5 1
+V0QZCkNbG_hPEozcDod1zY3
+!s100 @O@lF1bfYbF2HiTDEAVKG0
+R6
+32
+Z16 !s110 1796321114
+!i10b 1
+Z17 !s108 1796321114.000000
+Z18 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Admin/Documents/ECE275/Stopwatch/clock_divider.vhd|
+Z19 !s107 C:/Users/Admin/Documents/ECE275/Stopwatch/clock_divider.vhd|
+!i113 1
+R11
+R12
+Aarch
+R1
+R2
+DEx4 work 13 clock_divider 0 22 0QZCkNbG_hPEozcDod1zY3
+!i122 1
+l15
+L10 19
+VP@agA;Q?:GAMg6VQ@nM>D2
+!s100 8<UWgBBzZK6gX2m4a4^K:1
+R6
+32
+R16
+!i10b 1
+R17
+R18
+R19
+!i113 1
+R11
+R12
+Edigit
+Z20 w1795236754
+R1
+R2
+!i122 2
+R3
+Z21 8C:/Users/Admin/Documents/ECE275/Stopwatch/Digit.vhd
+Z22 FC:/Users/Admin/Documents/ECE275/Stopwatch/Digit.vhd
+l0
+L4 1
+VQ]9Mk8KoTk_`aD1G=nQ3]2
+!s100 iC?m^Yi]b<O4`BBeNJ<jJ0
+R6
+32
+R16
+!i10b 1
+R17
+Z23 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Admin/Documents/ECE275/Stopwatch/Digit.vhd|
+Z24 !s107 C:/Users/Admin/Documents/ECE275/Stopwatch/Digit.vhd|
+!i113 1
+R11
+R12
+Aarch
+R1
+R2
+DEx4 work 5 digit 0 22 Q]9Mk8KoTk_`aD1G=nQ3]2
+!i122 2
+l41
+L13 41
+VzZG9_M0S0]ic@70_hH<L21
+!s100 9j@hLYV2T_IGN]JNjdf<G1
+R6
+32
+R16
+!i10b 1
+R17
+R23
+R24
+!i113 1
+R11
+R12
+Eha
+Z25 w1790874086
+R1
+R2
+!i122 3
+R3
+Z26 8C:/Users/Admin/Documents/ECE275/Stopwatch/HA.vhd
+Z27 FC:/Users/Admin/Documents/ECE275/Stopwatch/HA.vhd
+l0
+L4 1
+VNL@DE99k7oo]HVhF`E^Ie0
+!s100 f]6VRJm]R<_z1?zQVZHEW3
+R6
+32
+R16
+!i10b 1
+R17
+Z28 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Admin/Documents/ECE275/Stopwatch/HA.vhd|
+Z29 !s107 C:/Users/Admin/Documents/ECE275/Stopwatch/HA.vhd|
+!i113 1
+R11
+R12
+Aarch
+R1
+R2
+DEx4 work 2 ha 0 22 NL@DE99k7oo]HVhF`E^Ie0
+!i122 3
+l10
+L9 5
+VGOh<g]ggEnQ`S[zD84AfF2
+!s100 HX]8`eJA<OAE`2RMTId?O2
+R6
+32
+R16
+!i10b 1
+R17
+R28
+R29
+!i113 1
+R11
+R12
+Emux2to1
+Z30 w1795128123
+R1
+R2
+!i122 4
+R3
+Z31 8C:/Users/Admin/Documents/ECE275/Stopwatch/Mux2to1.vhd
+Z32 FC:/Users/Admin/Documents/ECE275/Stopwatch/Mux2to1.vhd
+l0
+L4 1
+V0C<T<k;=4g_SeJP[RN_]M3
+!s100 B>h@z2hfIbGKhA6Ae>2TH0
+R6
+32
+R16
+!i10b 1
+R17
+Z33 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Admin/Documents/ECE275/Stopwatch/Mux2to1.vhd|
+Z34 !s107 C:/Users/Admin/Documents/ECE275/Stopwatch/Mux2to1.vhd|
+!i113 1
+R11
+R12
+Aarch
+R1
+R2
+DEx4 work 7 mux2to1 0 22 0C<T<k;=4g_SeJP[RN_]M3
+!i122 4
+l13
+L12 7
+VX15_4G]AGDVoe_3@N2N=41
+!s100 jS4]0k^]P@fCNhdB6j]oF3
+R6
+32
+R16
+!i10b 1
+R17
+R33
+R34
+!i113 1
+R11
+R12
+Emuxtestbench
+Z35 w1796321409
+Z36 DPx4 ieee 11 numeric_std 0 22 aU^R8eGcicLcUFIaBQSL>3
+R1
+R2
+!i122 11
+R3
+Z37 8C:/Users/Admin/Documents/ECE275/StopwatchTestbench/MUXTestbench.vhd
+Z38 FC:/Users/Admin/Documents/ECE275/StopwatchTestbench/MUXTestbench.vhd
+l0
+L5 1
+Vi>`5cLB^Tda<d0RLVDjij0
+!s100 Gol^I3USAfk4;9^T^EnTe0
+R6
+32
+Z39 !s110 1796321413
+!i10b 1
+Z40 !s108 1796321413.000000
+Z41 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Admin/Documents/ECE275/StopwatchTestbench/MUXTestbench.vhd|
+Z42 !s107 C:/Users/Admin/Documents/ECE275/StopwatchTestbench/MUXTestbench.vhd|
+!i113 1
+R11
+R12
+Aarch
+R36
+R1
+R2
+DEx4 work 12 muxtestbench 0 22 i>`5cLB^Tda<d0RLVDjij0
+!i122 11
+l22
+L8 42
+VoKTVVo_cC8cTIUTEQH1Xj1
+!s100 [DAQSW7;DD2F=T?`Q=9S51
+R6
+32
+R39
+!i10b 1
+R40
+R41
+R42
+!i113 1
+R11
+R12
+Erca
+Z43 w1795128050
+R1
+R2
+!i122 5
+R3
+Z44 8C:/Users/Admin/Documents/ECE275/Stopwatch/RCA.vhd
+Z45 FC:/Users/Admin/Documents/ECE275/Stopwatch/RCA.vhd
+l0
+L4 1
+V0hoY73Id?DoKVB5[K?X411
+!s100 dOMbDU[H4ffjW17G2_Eca2
+R6
+32
+Z46 !s110 1796321115
+!i10b 1
+Z47 !s108 1796321115.000000
+Z48 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Admin/Documents/ECE275/Stopwatch/RCA.vhd|
+Z49 !s107 C:/Users/Admin/Documents/ECE275/Stopwatch/RCA.vhd|
+!i113 1
+R11
+R12
+Aarch
+R1
+R2
+DEx4 work 3 rca 0 22 0hoY73Id?DoKVB5[K?X411
+!i122 5
+l22
+L10 22
+VR:c`iPOXnPm=164MclfN`2
+!s100 z@5B?@F[3<d:XCWGk<_7R2
+R6
+32
+R46
+!i10b 1
+R47
+R48
+R49
+!i113 1
+R11
+R12
+Eregn
+Z50 w1795235053
+R1
+R2
+!i122 6
+R3
+Z51 8C:/Users/Admin/Documents/ECE275/Stopwatch/RegN.vhd
+Z52 FC:/Users/Admin/Documents/ECE275/Stopwatch/RegN.vhd
+l0
+L4 1
+VmXiFbNmFZ;Bd5WK_HG?0O2
+!s100 cmYO63l`LKF0XNZU^WVSO1
+R6
+32
+R46
+!i10b 1
+R47
+Z53 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Admin/Documents/ECE275/Stopwatch/RegN.vhd|
+Z54 !s107 C:/Users/Admin/Documents/ECE275/Stopwatch/RegN.vhd|
+!i113 1
+R11
+R12
+Aarch
+R1
+R2
+DEx4 work 4 regn 0 22 mXiFbNmFZ;Bd5WK_HG?0O2
+!i122 6
+l12
+L11 13
+VEL8UOGZ1V0HVOS24oG4`<3
+!s100 MfA5F_BR^[0SmXF71NL@23
+R6
+32
+R46
+!i10b 1
+R47
+R53
+R54
+!i113 1
+R11
+R12
+Estopwatch
+Z55 w1795236548
+R1
+R2
+!i122 7
+R3
+Z56 8C:/Users/Admin/Documents/ECE275/Stopwatch/Stopwatch.vhd
+Z57 FC:/Users/Admin/Documents/ECE275/Stopwatch/Stopwatch.vhd
+l0
+L4 1
+V9T97Uk]RAQTfPCk:TSEf51
+!s100 A7nil[dAcl_X0maPKM<H=0
+R6
+32
+R46
+!i10b 1
+R47
+Z58 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Admin/Documents/ECE275/Stopwatch/Stopwatch.vhd|
+Z59 !s107 C:/Users/Admin/Documents/ECE275/Stopwatch/Stopwatch.vhd|
+!i113 1
+R11
+R12
+Aarch
+R1
+R2
+DEx4 work 9 stopwatch 0 22 9T97Uk]RAQTfPCk:TSEf51
+!i122 7
+l28
+L9 30
+V^Ok]Xzd;kCb8:W>n8e]4B0
+!s100 Q;OGcI=3hF<MCRmaGk]EK2
+R6
+32
+R46
+!i10b 1
+R47
+R58
+R59
+!i113 1
+R11
+R12
+Etestbenchmux
+Z60 w1796320955
+R36
+R1
+R2
+!i122 8
+R3
+R37
+R38
+l0
+L5 1
+VNQCUFUA_cg<Eo[S3DRf202
+!s100 a8zDYDiW:keNUl9gjhHWj1
+R6
+32
+Z61 !s110 1796321116
+!i10b 1
+R47
+R41
+R42
+!i113 1
+R11
+R12
+Aarch
+R36
+R1
+R2
+DEx4 work 12 testbenchmux 0 22 NQCUFUA_cg<Eo[S3DRf202
+!i122 8
+l23
+L8 86
+V<TGmel?QRTDcMc9REDMeU2
+!s100 GNmYF8Q??D40PcOQ<6ffI0
+R6
+32
+R61
+!i10b 1
+R47
+R41
+R42
+!i113 1
+R11
+R12

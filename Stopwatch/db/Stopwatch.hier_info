@@ -4,20 +4,20 @@ reset => Digit:stage2.reset
 start => Digit:stage1.start
 start => Digit:stage2.start
 clk => clock_divider:stage0.clk_old
-Seg0[0] <= Digit:stage1.Seg[0]
-Seg0[1] <= Digit:stage1.Seg[1]
-Seg0[2] <= Digit:stage1.Seg[2]
-Seg0[3] <= Digit:stage1.Seg[3]
-Seg0[4] <= Digit:stage1.Seg[4]
-Seg0[5] <= Digit:stage1.Seg[5]
-Seg0[6] <= Digit:stage1.Seg[6]
-seg1[0] <= Digit:stage2.Seg[0]
-seg1[1] <= Digit:stage2.Seg[1]
-seg1[2] <= Digit:stage2.Seg[2]
-seg1[3] <= Digit:stage2.Seg[3]
-seg1[4] <= Digit:stage2.Seg[4]
-seg1[5] <= Digit:stage2.Seg[5]
-seg1[6] <= Digit:stage2.Seg[6]
+Seg0[0] << Digit:stage1.Seg[0]
+Seg0[1] << Digit:stage1.Seg[1]
+Seg0[2] << Digit:stage1.Seg[2]
+Seg0[3] << Digit:stage1.Seg[3]
+Seg0[4] << Digit:stage1.Seg[4]
+Seg0[5] << Digit:stage1.Seg[5]
+Seg0[6] << Digit:stage1.Seg[6]
+seg1[0] << Digit:stage2.Seg[0]
+seg1[1] << Digit:stage2.Seg[1]
+seg1[2] << Digit:stage2.Seg[2]
+seg1[3] << Digit:stage2.Seg[3]
+seg1[4] << Digit:stage2.Seg[4]
+seg1[5] << Digit:stage2.Seg[5]
+seg1[6] << Digit:stage2.Seg[6]
 
 
 |Stopwatch|clock_divider:stage0
