@@ -15,3 +15,9 @@
 # Compile of MUXTestbench.vhd failed with 8 errors.
 # Compile of MUXTestbench.vhd failed with 8 errors.
 # Compile of MUXTestbench.vhd was successful.
+# Compile of RcaTestbench.vhd failed with 3 errors.
+# Compile of RcaTestbench.vhd failed with 3 errors.
+# Compile of RcaTestbench.vhd failed with 3 errors.
+# Compile of RcaTestbench.vhd failed with 1 errors.
+# Compile of RcaTestbench.vhd was successful.
+# Compile of BcdTestbench.vhd was successful.
