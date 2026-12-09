@@ -33,19 +33,34 @@ architecture arch of Digit is
 	 
 
     signal QQ, Sum, D : std_logic_vector(3 downto 0);
-	 signal Hz1, Detects : std_logic;
+    signal Detects, ResetN : std_logic;
 
 begin
-	stage0: RegN port map(Hz1, reset, start, D, QQ);
-	--stage1: BCD_Decode port map(Q, Seg);
-	stage1: Q <= QQ;
-	
-	Detects <= '1' when
-		(Digit = 0 and QQ = "1010") or -- Binary 10
-		(Digit = 1  and QQ = "0110") -- Binary 6
-	else '0';
-	Detect <= Detects;
-	
-	stage2: RCA port map(QQ, Cin, Sum);
-	stage3: MUX2to1 port map(Detects, Sum, "0000", D);
+
+    -- Convert active-high reset to active-low reset
+    ResetN <= not reset;
+
+    -- Store current digit
+    stage0: RegN port map(clk, ResetN, start, D, QQ);
+
+    -- Output current digit
+    Q <= QQ;
+
+    -- Detect rollover
+    Detects <= '1' when
+        Cin = '1' and (
+            (Digit = 0 and QQ = "1001") or
+            (Digit = 1 and QQ = "0101")
+        )
+    else '0';
+
+    -- Carry output
+    Detect <= Detects and start and not reset;
+
+    -- Increment current digit
+    stage2: RCA port map(QQ, Cin, Sum);
+
+    -- Select incremented value or zero
+    stage3: MUX2to1 port map(Detects, Sum, "0000", D);
+
 end architecture;
