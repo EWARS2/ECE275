@@ -1,0 +1,39 @@
+# Compile of JK_FF.vhd was successful.
+# Compile of Lab7.vhd was successful.
+# Compile of testbench.vhd was successful.
+# 3 compiles, 0 failed with no errors.
+vsim work.testbench
+# vsim work.testbench 
+# Start time: 23:43:37 on Dec 08,2026
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.testbench(arch)
+# Loading work.lab7(arch)
+# Loading work.jk_ff(arch)
+add wave -position insertpoint  \
+sim:/testbench/Reset \
+sim:/testbench/Clock \
+sim:/testbench/Q
+run
+# Compile of testbench.vhd was successful.
+vsim work.testbench
+# End time: 23:45:35 on Dec 08,2026, Elapsed time: 0:01:58
+# Errors: 0, Warnings: 8
+# vsim work.testbench 
+# Start time: 23:45:35 on Dec 08,2026
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.testbench(arch)
+# Loading work.lab7(arch)
+# Loading work.jk_ff(arch)
+add wave -position insertpoint  \
+sim:/testbench/Reset \
+sim:/testbench/Clock \
+sim:/testbench/Q
+run
+# End time: 23:46:03 on Dec 08,2026, Elapsed time: 0:00:28
+# Errors: 0, Warnings: 1
