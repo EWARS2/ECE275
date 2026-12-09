@@ -1919,3 +1919,5 @@ sim:/digittestbench/Modulus
 run
 # ** Note: Tests finished
 #    Time: 1740 ns  Iteration: 0  Instance: /digittestbench
+# End time: 22:45:04 on Dec 08,2026, Elapsed time: 1:04:10
+# Errors: 0, Warnings: 1
