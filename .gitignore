@@ -7,3 +7,9 @@ __MACOSX/
 .AppleDouble
 .LSOverride
 Icon[]
+
+# ModelSim crap
+work/
+transcript
+*.wlf
+*.cr.mti
