@@ -182,3 +182,42 @@ vsim work.stopwatchtestbench
 # Loading work.ha(arch)
 # Loading work.mux2to1(arch)
 # Loading work.bcd_decode(arch)
+vsim work.stopwatchtestbench
+# End time: 12:07:02 on Dec 10,2026, Elapsed time: 0:02:33
+# Errors: 0, Warnings: 1
+# vsim work.stopwatchtestbench 
+# Start time: 12:07:02 on Dec 10,2026
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.stopwatchtestbench(arch)
+# Loading work.stopwatch(arch)
+# Loading work.clock_divider(arch)
+# Loading work.digit(arch)
+# Loading work.regn(arch)
+# Loading work.rca(arch)
+# Loading work.ha(arch)
+# Loading work.mux2to1(arch)
+# Loading work.bcd_decode(arch)
+add wave -position insertpoint  \
+sim:/stopwatchtestbench/start \
+sim:/stopwatchtestbench/Segments \
+sim:/stopwatchtestbench/Seg1 \
+sim:/stopwatchtestbench/Seg0 \
+sim:/stopwatchtestbench/reset \
+sim:/stopwatchtestbench/HALF_CYCLES \
+sim:/stopwatchtestbench/finished \
+sim:/stopwatchtestbench/COUNT_PERIOD \
+sim:/stopwatchtestbench/CLK_PERIOD \
+sim:/stopwatchtestbench/clk
+run
+restart -f
+run
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# ** Note: Stopwatch testbench completed.
+#    Time: 18620 ns  Iteration: 0  Instance: /stopwatchtestbench
+# End time: 12:08:47 on Dec 10,2026, Elapsed time: 0:01:45
+# Errors: 0, Warnings: 1
