@@ -1,1 +1,91 @@
+# Compile of BCD_Decode.vhd was successful.
+# Compile of clock_divider.vhd was successful.
+# Compile of Digit.vhd was successful.
+# Compile of HA.vhd was successful.
+# Compile of Mux2to1.vhd was successful.
+# Compile of RCA.vhd was successful.
+# Compile of RegN.vhd was successful.
+# Compile of Stopwatch.vhd was successful.
+# Compile of StopwatchTestbench.vhd failed with 1 errors.
+# Compile of MUXTestbench.vhd was successful.
+# Compile of RcaTestbench.vhd was successful.
 # Compile of DigitTestbench.vhd was successful.
+# Compile of BcdTestbench.vhd was successful.
+# Compile of ClockDividerTestbench.vhd failed with 1 errors.
+# Compile of HATestbench.vhd failed with 1 errors.
+# Compile of RegNTestbench.vhd failed with 1 errors.
+# 16 compiles, 4 failed with 4 errors.
+# Compile of BCD_Decode.vhd was successful.
+# Compile of clock_divider.vhd was successful.
+# Compile of Digit.vhd was successful.
+# Compile of HA.vhd was successful.
+# Compile of Mux2to1.vhd was successful.
+# Compile of RCA.vhd was successful.
+# Compile of RegN.vhd was successful.
+# Compile of Stopwatch.vhd was successful.
+# Compile of StopwatchTestbench.vhd failed with 1 errors.
+# Compile of MUXTestbench.vhd was successful.
+# Compile of RcaTestbench.vhd was successful.
+# Compile of DigitTestbench.vhd was successful.
+# Compile of BcdTestbench.vhd was successful.
+# Compile of ClockDividerTestbench.vhd was successful.
+# Compile of HATestbench.vhd was successful.
+# Compile of RegNTestbench.vhd was successful.
+# 16 compiles, 1 failed with 1 error.
+vsim work.clockdividertestbench
+# vsim work.clockdividertestbench 
+# Start time: 11:34:51 on Dec 10,2026
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.clockdividertestbench(arch)
+# Loading work.clock_divider(arch)
+add wave -position insertpoint  \
+sim:/clockdividertestbench/clk_old \
+sim:/clockdividertestbench/clk_new \
+sim:/clockdividertestbench/finished \
+sim:/clockdividertestbench/CLK_PERIOD \
+sim:/clockdividertestbench/HALF_CYCLES
+run
+vsim work.hatestbench
+# End time: 11:36:03 on Dec 10,2026, Elapsed time: 0:01:12
+# Errors: 0, Warnings: 6
+# vsim work.hatestbench 
+# Start time: 11:36:03 on Dec 10,2026
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.hatestbench(arch)
+# Loading work.ha(arch)
+add wave -position insertpoint  \
+sim:/hatestbench/A \
+sim:/hatestbench/B \
+sim:/hatestbench/Sum \
+sim:/hatestbench/Cout \
+sim:/hatestbench/Result
+run
+# ** Note: HA testing complete.
+#    Time: 40 ns  Iteration: 0  Instance: /hatestbench
+vsim work.regntestbench
+# End time: 11:36:37 on Dec 10,2026, Elapsed time: 0:00:34
+# Errors: 0, Warnings: 1
+# vsim work.regntestbench 
+# Start time: 11:36:37 on Dec 10,2026
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.regntestbench(arch)
+# Loading work.regn(arch)
+add wave -position insertpoint  \
+sim:/regntestbench/clock \
+sim:/regntestbench/reset \
+sim:/regntestbench/load \
+sim:/regntestbench/D \
+sim:/regntestbench/Q \
+sim:/regntestbench/finished \
+sim:/regntestbench/N
+run
+# ** Note: RegN testing complete.
+#    Time: 360 ns  Iteration: 0  Instance: /regntestbench
