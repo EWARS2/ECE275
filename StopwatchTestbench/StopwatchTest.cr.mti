@@ -1,15 +1,28 @@
-C:/Users/Admin/Documents/ECE275/Stopwatch/Stopwatch.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Admin/Documents/ECE275/Stopwatch/Stopwatch.vhd
+C:/Users/Admin/Documents/ECE275/StopwatchTestbench/RegNTestbench.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Admin/Documents/ECE275/StopwatchTestbench/RegNTestbench.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity RegNTestbench
+-- Compiling architecture arch of RegNTestbench
+
+} {} {}} C:/Users/Admin/Documents/ECE275/StopwatchTestbench/StopwatchTestbench.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Admin/Documents/ECE275/StopwatchTestbench/StopwatchTestbench.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity StopwatchTestbench
+-- Compiling architecture arch of StopwatchTestbench
+
+} {} {}} C:/Users/Admin/Documents/ECE275/Stopwatch/Stopwatch.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Admin/Documents/ECE275/Stopwatch/Stopwatch.vhd
 Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
 -- Loading package STANDARD
 -- Loading package TEXTIO
 -- Loading package std_logic_1164
 -- Compiling entity Stopwatch
 -- Compiling architecture arch of Stopwatch
-
-} {} {}} C:/Users/Admin/Documents/ECE275/StopwatchTestbench/StopwatchTestbench.vhd {0 {vcom -work work -2002 -explicit -stats=none C:/Users/Admin/Documents/ECE275/StopwatchTestbench/StopwatchTestbench.vhd
-Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
--- Loading package STANDARD
-** Error (suppressible): C:/Users/Admin/Documents/ECE275/StopwatchTestbench/StopwatchTestbench.vhd(2): (vcom-1491) Empty source files.
 
 } {} {}} C:/Users/Admin/Documents/ECE275/Stopwatch/RCA.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Admin/Documents/ECE275/Stopwatch/RCA.vhd
 Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
@@ -71,6 +84,14 @@ Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 
 -- Compiling architecture arch of ClockDividerTestbench
 >>>>>>> Stashed changes
 
+} {} {}} C:/Users/Admin/Documents/ECE275/StopwatchTestbench/ClockDividerTestbench.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Admin/Documents/ECE275/StopwatchTestbench/ClockDividerTestbench.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity ClockDividerTestbench
+-- Compiling architecture arch of ClockDividerTestbench
+
 } {} {}} C:/Users/Admin/Documents/ECE275/Stopwatch/BCD_Decode.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Admin/Documents/ECE275/Stopwatch/BCD_Decode.vhd
 Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
 -- Loading package STANDARD
@@ -96,6 +117,15 @@ Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 
 -- Compiling entity RcaTestbench
 -- Compiling architecture arch of RcaTestbench
 
+} {} {}} C:/Users/Admin/Documents/ECE275/StopwatchTestbench/HATestbench.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Admin/Documents/ECE275/StopwatchTestbench/HATestbench.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity HATestbench
+-- Compiling architecture arch of HATestbench
+
 } {} {}} C:/Users/Admin/Documents/ECE275/Stopwatch/HA.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Admin/Documents/ECE275/Stopwatch/HA.vhd
 Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
 -- Loading package STANDARD
@@ -103,6 +133,14 @@ Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 
 -- Loading package std_logic_1164
 -- Compiling entity HA
 -- Compiling architecture arch of HA
+
+} {} {}} C:/Users/Admin/Documents/ECE275/Stopwatch/clock_divider.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Admin/Documents/ECE275/Stopwatch/clock_divider.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity clock_divider
+-- Compiling architecture arch of clock_divider
 
 } {} {}} C:/Users/Admin/Documents/ECE275/StopwatchTestbench/MUXTestbench.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Admin/Documents/ECE275/StopwatchTestbench/MUXTestbench.vhd
 Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
@@ -112,13 +150,5 @@ Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 
 -- Loading package NUMERIC_STD
 -- Compiling entity MUXTestbench
 -- Compiling architecture arch of MUXTestbench
-
-} {} {}} C:/Users/Admin/Documents/ECE275/Stopwatch/clock_divider.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Admin/Documents/ECE275/Stopwatch/clock_divider.vhd
-Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
--- Loading package STANDARD
--- Loading package TEXTIO
--- Loading package std_logic_1164
--- Compiling entity clock_divider
--- Compiling architecture arch of clock_divider
 
 } {} {}}

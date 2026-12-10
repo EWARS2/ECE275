@@ -309,6 +309,7 @@ sim:/regntestbench/N
 run
 # ** Note: RegN testing complete.
 #    Time: 360 ns  Iteration: 0  Instance: /regntestbench
+<<<<<<< HEAD
 <<<<<<< Updated upstream
 =======
 vsim work.stopwatchtestbench
@@ -316,6 +317,14 @@ vsim work.stopwatchtestbench
 # Errors: 0, Warnings: 1
 # vsim work.stopwatchtestbench 
 # Start time: 13:31:09 on Dec 10,2026
+=======
+# Compile of StopwatchTestbench.vhd was successful.
+vsim work.stopwatchtestbench
+# End time: 11:43:46 on Dec 10,2026, Elapsed time: 0:07:09
+# Errors: 0, Warnings: 2
+# vsim work.stopwatchtestbench 
+# Start time: 11:43:46 on Dec 10,2026
+>>>>>>> f7f6f575464219ca2f911bf2e41087b51dde6734
 # Loading std.standard
 # Loading std.textio(body)
 # Loading ieee.std_logic_1164(body)
@@ -337,6 +346,7 @@ sim:/stopwatchtestbench/Seg0 \
 sim:/stopwatchtestbench/Seg1 \
 sim:/stopwatchtestbench/finished \
 sim:/stopwatchtestbench/CLK_PERIOD \
+<<<<<<< HEAD
 sim:/stopwatchtestbench/HALF_CYCLES \
 sim:/stopwatchtestbench/COUNT_PERIOD \
 sim:/stopwatchtestbench/Segments
@@ -345,6 +355,104 @@ restart -f
 run
 # ** Note: Stopwatch testbench completed.
 #    Time: 18620 ns  Iteration: 0  Instance: /stopwatchtestbench
+=======
+sim:/stopwatchtestbench/COUNT_PERIOD \
+sim:/stopwatchtestbench/Segments
+run
+# Compile of Mux2to1.vhd was successful.
+# Compile of BCD_Decode.vhd was successful.
+# Compile of clock_divider.vhd was successful.
+# Compile of Digit.vhd was successful.
+# Compile of HA.vhd was successful.
+# Compile of Mux2to1.vhd was successful.
+# Compile of RCA.vhd was successful.
+# Compile of RegN.vhd was successful.
+# Compile of Stopwatch.vhd was successful.
+# Compile of StopwatchTestbench.vhd was successful.
+# Compile of MUXTestbench.vhd was successful.
+# Compile of RcaTestbench.vhd was successful.
+# Compile of DigitTestbench.vhd was successful.
+# Compile of BcdTestbench.vhd was successful.
+# Compile of ClockDividerTestbench.vhd was successful.
+# Compile of HATestbench.vhd was successful.
+# Compile of RegNTestbench.vhd was successful.
+# 16 compiles, 0 failed with no errors.
+vsim work.clockdividertestbench
+# End time: 12:02:47 on Dec 10,2026, Elapsed time: 0:19:01
+# Errors: 0, Warnings: 3
+# vsim work.clockdividertestbench 
+# Start time: 12:02:47 on Dec 10,2026
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.clockdividertestbench(arch)
+# Loading work.clock_divider(arch)
+add wave -position insertpoint  \
+sim:/clockdividertestbench/clk_old \
+sim:/clockdividertestbench/clk_new \
+sim:/clockdividertestbench/finished \
+sim:/clockdividertestbench/CLK_PERIOD \
+sim:/clockdividertestbench/HALF_CYCLES
+run
+# ** Note: Clock transition 1 successful.
+#    Time: 91 ns  Iteration: 0  Instance: /clockdividertestbench
+# ** Note: Clock transition 2 successful.
+#    Time: 191 ns  Iteration: 0  Instance: /clockdividertestbench
+# ** Note: Clock transition 3 successful.
+#    Time: 291 ns  Iteration: 0  Instance: /clockdividertestbench
+# ** Note: Clock transition 4 successful.
+#    Time: 391 ns  Iteration: 0  Instance: /clockdividertestbench
+# ** Note: Clock divider testing complete.
+#    Time: 391 ns  Iteration: 0  Instance: /clockdividertestbench
+vsim work.stopwatchtestbench
+# End time: 12:04:29 on Dec 10,2026, Elapsed time: 0:01:42
+# Errors: 0, Warnings: 1
+# vsim work.stopwatchtestbench 
+# Start time: 12:04:29 on Dec 10,2026
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.stopwatchtestbench(arch)
+# Loading work.stopwatch(arch)
+# Loading work.clock_divider(arch)
+# Loading work.digit(arch)
+# Loading work.regn(arch)
+# Loading work.rca(arch)
+# Loading work.ha(arch)
+# Loading work.mux2to1(arch)
+# Loading work.bcd_decode(arch)
+vsim work.stopwatchtestbench
+# End time: 12:07:02 on Dec 10,2026, Elapsed time: 0:02:33
+# Errors: 0, Warnings: 1
+# vsim work.stopwatchtestbench 
+# Start time: 12:07:02 on Dec 10,2026
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.stopwatchtestbench(arch)
+# Loading work.stopwatch(arch)
+# Loading work.clock_divider(arch)
+# Loading work.digit(arch)
+# Loading work.regn(arch)
+# Loading work.rca(arch)
+# Loading work.ha(arch)
+# Loading work.mux2to1(arch)
+# Loading work.bcd_decode(arch)
+add wave -position insertpoint  \
+sim:/stopwatchtestbench/start \
+sim:/stopwatchtestbench/Segments \
+sim:/stopwatchtestbench/Seg1 \
+sim:/stopwatchtestbench/Seg0 \
+sim:/stopwatchtestbench/reset \
+sim:/stopwatchtestbench/HALF_CYCLES \
+sim:/stopwatchtestbench/finished \
+sim:/stopwatchtestbench/COUNT_PERIOD \
+sim:/stopwatchtestbench/CLK_PERIOD \
+sim:/stopwatchtestbench/clk
+run
+>>>>>>> f7f6f575464219ca2f911bf2e41087b51dde6734
 restart -f
 run
 # GetModuleFileName: The specified module could not be found.
@@ -352,6 +460,11 @@ run
 # 
 # ** Note: Stopwatch testbench completed.
 #    Time: 18620 ns  Iteration: 0  Instance: /stopwatchtestbench
+<<<<<<< HEAD
 # End time: 13:40:29 on Dec 10,2026, Elapsed time: 0:09:20
 # Errors: 0, Warnings: 1
 >>>>>>> Stashed changes
+=======
+# End time: 12:08:47 on Dec 10,2026, Elapsed time: 0:01:45
+# Errors: 0, Warnings: 1
+>>>>>>> f7f6f575464219ca2f911bf2e41087b51dde6734

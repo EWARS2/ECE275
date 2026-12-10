@@ -7,12 +7,17 @@ end;
 architecture arch of ClockDividerTestbench is
 
     component clock_divider is
-        port(clk_old : in std_logic;
-             clk_new : out std_logic);
+        generic (
+            HALF_CYCLES : positive := 25000000
+        );
+        port (
+            clk_old : in std_logic;
+            clk_new : out std_logic
+        );
     end component;
 
     constant CLK_PERIOD : time := 20 ns;
-    constant HALF_CYCLES : integer := 25000000;
+    constant HALF_CYCLES : positive := 5;
 
     signal clk_old : std_logic := '0';
     signal clk_new : std_logic;
@@ -21,7 +26,9 @@ architecture arch of ClockDividerTestbench is
 
 begin
 
-    DUT: clock_divider port map(clk_old, clk_new);
+    DUT: clock_divider
+        generic map(HALF_CYCLES => HALF_CYCLES)
+        port map(clk_old, clk_new);
 
     -- Generate a 50 MHz clock
     clock_process: process
@@ -88,4 +95,4 @@ begin
 
     end process;
 
-end;
+end architecture;
