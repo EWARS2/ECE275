@@ -1,0 +1,8 @@
+# Treat ModelSim project files as non-mergeable
+*.mpf -merge
+
+# Treat compiled ModelSim databases as binary
+*.qdb binary
+*.qpg binary
+*.qtl binary
+*.wlf binary
